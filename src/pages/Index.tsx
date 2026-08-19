@@ -185,11 +185,11 @@ const Index = () => {
             </div>
 
             <div className="relative">
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-800 aspect-[4/5] bg-slate-800">
+              <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-800">
                 <img
                   src="https://vibe.filesafe.space/1787104428593896518/assets/d1bae56a-e81f-44f9-9499-31a5f6d15838.png"
                   alt="Clean Luxury Interior with Organic Detailing Products"
-                  className="w-full h-full object-cover"
+                  className="w-full h-auto object-cover"
                 />
               </div>
               <div className="absolute -bottom-6 -left-6 bg-white text-slate-900 p-5 rounded-2xl shadow-2xl max-w-xs hidden sm:block border border-slate-200">
