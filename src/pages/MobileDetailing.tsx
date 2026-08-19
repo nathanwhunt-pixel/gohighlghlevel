@@ -2,14 +2,9 @@ import { Link } from 'react-router-dom';
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
 import { Button } from '@/components/ui/button';
-import { Leaf, CheckCircle, Calendar, Sparkles, Droplets, Wind } from 'lucide-react';
+import { Leaf, CheckCircle, Calendar, Droplets, Wind, Car } from 'lucide-react';
 
 const features = [
-  {
-    icon: Sparkles,
-    title: 'Multi-Stage Paint Correction',
-    description: 'Machine polishing removes swirls, oxidation, and light scratches for a true showroom finish.',
-  },
   {
     icon: Leaf,
     title: 'Organic Steam Interior',
@@ -24,6 +19,11 @@ const features = [
     icon: Wind,
     title: 'Odor & Allergen Removal',
     description: 'High-heat thermal extraction lifts stubborn odors, pet hair, and bacteria from every surface.',
+  },
+  {
+    icon: Car,
+    title: '100% Mobile Convenience',
+    description: 'We bring our own water, power, and equipment straight to your home or office — no drop-off required.',
   },
 ];
 
@@ -69,20 +69,29 @@ const MobileDetailing = () => {
       </section>
 
       <section className="py-16 bg-white border-t border-slate-200">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl sm:text-3xl font-black text-slate-900">Why Organic Steam Cleaning?</h2>
-          <div className="mt-6 space-y-3">
-            {[
-              'Plant-derived, non-toxic, allergen-free cleaning formulas',
-              '300°F high-heat steam thermal extraction for deep sanitization',
-              'Removes stubborn odors, food spills, dog hair & bacteria',
-              'Safe for children, pets, and fine leather interiors',
-            ].map((point) => (
-              <div key={point} className="flex items-center gap-3 text-sm text-slate-700">
-                <CheckCircle className="w-5 h-5 text-emerald-500 shrink-0" />
-                <span>{point}</span>
-              </div>
-            ))}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 className="text-2xl sm:text-3xl font-black text-slate-900">Why Organic Steam Cleaning?</h2>
+            <div className="mt-6 space-y-3">
+              {[
+                'Plant-derived, non-toxic, allergen-free cleaning formulas',
+                '300°F high-heat steam thermal extraction for deep sanitization',
+                'Removes stubborn odors, food spills, dog hair & bacteria',
+                'Safe for children, pets, and fine leather interiors',
+              ].map((point) => (
+                <div key={point} className="flex items-center gap-3 text-sm text-slate-700">
+                  <CheckCircle className="w-5 h-5 text-emerald-500 shrink-0" />
+                  <span>{point}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="relative rounded-3xl overflow-hidden shadow-xl border border-slate-200 aspect-[4/5] bg-slate-100">
+            <img
+              src="https://vibe.filesafe.space/1787104428593896518/assets/d1bae56a-e81f-44f9-9499-31a5f6d15838.png"
+              alt="Organic steam interior detailing on a vehicle interior"
+              className="w-full h-full object-cover"
+            />
           </div>
         </div>
       </section>

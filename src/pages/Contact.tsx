@@ -35,14 +35,14 @@ const Contact = () => {
           </a>
 
           <a
-            href="mailto:info@huntautospa.com"
+            href="mailto:huntautospa@gmail.com"
             className="bg-white border border-slate-200 rounded-2xl p-8 text-center hover:shadow-lg transition-shadow"
           >
             <div className="inline-flex p-4 rounded-xl bg-slate-900 text-white mb-4">
               <Mail className="w-6 h-6 text-sky-400" />
             </div>
             <h3 className="font-bold text-slate-900 text-lg">Email</h3>
-            <p className="mt-2 text-slate-600 text-sm">info@huntautospa.com</p>
+            <p className="mt-2 text-slate-600 text-sm">huntautospa@gmail.com</p>
           </a>
 
           <div className="bg-white border border-slate-200 rounded-2xl p-8 text-center">

@@ -193,11 +193,15 @@ const Index = () => {
                 />
               </div>
               <div className="absolute -bottom-6 -left-6 bg-white text-slate-900 p-5 rounded-2xl shadow-2xl max-w-xs hidden sm:block border border-slate-200">
-                <p className="text-xs font-bold text-emerald-600 uppercase">Client Review Highlight</p>
-                <p className="text-xs italic text-slate-700 mt-1">
-                  "Glad I enjoyed the organic products and steam cleaning process!"
+                <div className="flex items-center gap-1 text-yellow-400">
+                  {[...Array(5)].map((_, i) => (
+                    <Star key={i} className="w-4 h-4 fill-yellow-400" />
+                  ))}
+                </div>
+                <p className="text-xs font-bold text-slate-900 mt-2">5.0 Rated on Google</p>
+                <p className="text-[11px] text-slate-500 mt-1">
+                  Real reviews from Hunt Auto Spa customers across St. Pete & Tampa Bay
                 </p>
-                <p className="text-[10px] text-slate-400 mt-2 font-bold">— Dunedin MF (Google 5-Star)</p>
               </div>
             </div>
           </div>

@@ -32,8 +32,16 @@ const CeramicCoating = () => {
     <div className="min-h-screen bg-slate-50 flex flex-col font-sans text-slate-900">
       <Navbar />
 
-      <section className="bg-slate-950 text-white py-16 md:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative bg-slate-950 text-white overflow-hidden py-16 md:py-24">
+        <div className="absolute inset-0 z-0">
+          <img
+            src="https://vibe.filesafe.space/1787104428593896518/assets/63201255-7f3e-488c-9e08-a09e26e563fa.png"
+            alt="Ceramic coated vehicle paint with deep gloss finish"
+            className="w-full h-full object-cover object-center opacity-40 mix-blend-luminosity scale-105"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/90 to-transparent"></div>
+        </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <span className="inline-flex items-center gap-1.5 bg-blue-600/20 text-blue-300 border border-blue-500/30 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4">
             <Shield className="w-4 h-4" /> Ceramic Coating
           </span>

@@ -34,9 +34,9 @@ export const Footer = () => {
               Services
             </h4>
             <ul className="space-y-2 text-sm">
-              <li><Link to="/mobile-detailing" className="hover:text-sky-400">Mobile Detailing</Link></li>
+              <li><Link to="/paint-correction" className="hover:text-sky-400">Paint Correction</Link></li>
               <li><Link to="/ceramic-coating" className="hover:text-sky-400">Ceramic Coating</Link></li>
-              <li><Link to="/mobile-detailing" className="hover:text-sky-400">Paint Correction</Link></li>
+              <li><Link to="/mobile-detailing" className="hover:text-sky-400">Mobile Detailing</Link></li>
               <li><Link to="/mobile-detailing" className="hover:text-sky-400">Organic Steam Interior</Link></li>
             </ul>
           </div>
@@ -63,7 +63,7 @@ export const Footer = () => {
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-sky-400 shrink-0" />
-                <a href="mailto:info@huntautospa.com" className="hover:text-sky-400">info@huntautospa.com</a>
+                <a href="mailto:huntautospa@gmail.com" className="hover:text-sky-400">huntautospa@gmail.com</a>
               </li>
               <li className="flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-sky-400 shrink-0" />

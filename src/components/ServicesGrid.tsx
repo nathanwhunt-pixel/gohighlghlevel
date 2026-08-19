@@ -8,7 +8,7 @@ const services = [
     description:
       'Machine polishing removes swirls, oxidation & scratches to restore true showroom gloss.',
     color: 'bg-blue-600',
-    to: '/mobile-detailing',
+    to: '/paint-correction',
   },
   {
     icon: Shield,

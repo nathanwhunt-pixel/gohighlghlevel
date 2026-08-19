@@ -5,8 +5,9 @@ import { Button } from '@/components/ui/button';
 
 const navLinks = [
   { label: 'Home', to: '/' },
-  { label: 'Mobile Detailing', to: '/mobile-detailing' },
+  { label: 'Paint Correction', to: '/paint-correction' },
   { label: 'Ceramic Coating', to: '/ceramic-coating' },
+  { label: 'Mobile Detailing', to: '/mobile-detailing' },
   { label: 'Reviews', to: '/reviews' },
   { label: 'Contact', to: '/contact' },
 ];
